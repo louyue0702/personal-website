@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="月亮 - AI产品经理 | 专注于大模型应用、AI Agent、产品创新">
+    <meta name="keywords" content="AI产品经理, 大模型, AI Agent, RAG, 产品设计">
+    <title>月亮 | AI产品经理</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">月亮</a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">关于我</a></li>
+                <li><a href="#projects" class="nav-link">项目</a></li>
+                <li><a href="#knowledge" class="nav-link">知识库</a></li>
+                <li><a href="#skills" class="nav-link">技能</a></li>
+                <li><a href="#contact" class="nav-link">联系</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">AI Product Manager</div>
+                <h1 class="hero-title">
+                    你好，我是<span class="highlight">月亮</span>
+                </h1>
+                <p class="hero-subtitle">
+                    专注于大模型应用、AI Agent、产品创新<br>
+                    用技术驱动产品，用产品创造价值
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">查看项目</a>
+                    <a href="#contact" class="btn btn-secondary">联系我</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-shape"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-intro">
+                        作为一名AI产品经理，我致力于将前沿AI技术转化为实际可用的产品解决方案。
+                        我相信技术的价值在于应用，产品的价值在于解决真实问题。
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🎯</div>
+                            <div class="highlight-text">
+                                <h4>产品思维</h4>
+                                <p>从用户痛点出发，构建有价值的产品方案</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🤖</div>
+                            <div class="highlight-text">
+                                <h4>AI技术</h4>
+                                <p>深入理解LLM、RAG、AI Agent等核心技术</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">⚡</div>
+                            <div class="highlight-text">
+                                <h4>自动化</h4>
+                                <p>善于利用工具提升效率，构建自动化工作流</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">12+</div>
+                        <div class="stat-label">知识库分区</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">136K+</div>
+                        <div class="stat-label">参考文档浏览</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">220K+</div>
+                        <div class="stat-label">内容点赞数</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">项目展示</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">📚</div>
+                        <div class="project-tags">
+                            <span class="tag">知识管理</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AI产品经理知识库</h3>
+                    <p class="project-description">
+                        构建完整的AI产品经理知识体系，涵盖LLM技术、AI Agent、RAG、大模型微调、
+                        多模态、扩散模型等前沿技术资料，以及AIGC项目案例拆解、面试真题等实用内容。
+                    </p>
+                    <div class="project-features">
+                        <span>✓ 12个主题分区</span>
+                        <span>✓ 飞书在线知识库</span>
+                        <span>✓ 本地Markdown版本</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="project-link">
+                            访问知识库 →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🤖</div>
+                        <div class="project-tags">
+                            <span class="tag">自动化</span>
+                            <span class="tag">大模型</span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">豆包大模型自动化工作流</h3>
+                    <p class="project-description">
+                        基于火山引擎豆包大模型构建的自动化工作流系统，支持单轮/多轮对话、
+                        文档处理（总结、翻译、改写）、批量处理，以及产品经理专用分析功能。
+                    </p>
+                    <div class="project-features">
+                        <span>✓ Python客户端</span>
+                        <span>✓ 文档批量处理</span>
+                        <span>✓ 需求/竞品分析</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-link">本地项目</span>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🔒</div>
+                        <div class="project-tags">
+                            <span class="tag">安全</span>
+                            <span class="tag">工具</span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Skill安全审查系统</h3>
+                    <p class="project-description">
+                        建立AI技能安全审查流程，包括来源可信度检查、代码审查、权限范围评估、
+                        风险分级等环节，确保安装的第三方技能安全可靠。
+                    </p>
+                    <div class="project-features">
+                        <span>✓ 四级风险评估</span>
+                        <span>✓ 红旗检测清单</span>
+                        <span>✓ 自动化审查</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-link">已部署</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Base Section -->
+    <section id="knowledge" class="knowledge">
+        <div class="container">
+            <h2 class="section-title">知识库分区</h2>
+            <p class="section-subtitle">系统化的AI产品经理知识体系</p>
+            <div class="knowledge-grid">
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">🧭</div>
+                    <h3>热门资料</h3>
+                    <p>LLM、Transformer、AI Agent、RAG核心技术</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">🔧</div>
+                    <h3>AI产品经理技术合集</h3>
+                    <p>大模型微调、多模态、扩散模型</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">💻</div>
+                    <h3>大模型本地部署</h3>
+                    <p>本地部署教程与实践指南</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">🎯</div>
+                    <h3>AIGC项目案例拆解</h3>
+                    <p>真实项目案例深度分析</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">🤖</div>
+                    <h3>Coze搭建Agent</h3>
+                    <p>AI Agent开发实战教程</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">📐</div>
+                    <h3>Axure原型库</h3>
+                    <p>全行业600+份原型模板</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">📊</div>
+                    <h3>资源汇总</h3>
+                    <p>精选工具与资源集合</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">📖</div>
+                    <h3>产品经理书籍</h3>
+                    <p>经典书籍推荐与读书笔记</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">🛠️</div>
+                    <h3>实用方法和技巧</h3>
+                    <p>工作方法论与最佳实践</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">🔢</div>
+                    <h3>数学基础</h3>
+                    <p>AI必备数学知识体系</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">🧠</div>
+                    <h3>机器学习</h3>
+                    <p>ML算法与模型原理</p>
+                </a>
+                <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank" class="knowledge-card">
+                    <div class="knowledge-icon">💼</div>
+                    <h3>面试真题</h3>
+                    <p>AI产品经理面试题库</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">技能栈</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">产品能力</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">需求分析</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">产品规划</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">用户研究</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">数据分析</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">AI技术</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">LLM应用</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AI Agent</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">RAG技术</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Prompt Engineering</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">工具与技术</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Axure</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">飞书</span>
+                        <span class="skill-tag">Notion</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">API设计</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <p class="section-subtitle">欢迎交流AI产品相关话题</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-text">
+                            <h4>知识库</h4>
+                            <a href="https://my.feishu.cn/wiki/VzP2wsVx7iQ6zFkoaoDcbapXntb" target="_blank">访问飞书知识库</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <h4>时区</h4>
+                            <p>Asia/Shanghai (UTC+8)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <p>期待与您探讨AI产品创新、大模型应用落地等话题</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">月亮</span>
+                    <p class="footer-tagline">AI产品经理 | 持续学习 | 创造价值</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">关于</a>
+                    <a href="#projects">项目</a>
+                    <a href="#knowledge">知识库</a>
+                    <a href="#contact">联系</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 月亮. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
